@@ -6,7 +6,7 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para País Vasco: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-11-29 15:07 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 17 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 15 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
+**Última comprobación:** 2026-11-29 16:07 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 17 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 15 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
@@ -18,6 +18,7 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 16:05](checks/2026-11.md#es-boe-autonomico-20261129t160546z) | boe-autonomico | 17 | 0 | 0 | 0 | 15 (0) | la comprobación falló `publish-lag` | — |
 | [2026-11-29 15:05](checks/2026-11.md#es-boe-autonomico-20261129t150539z) | boe-autonomico | 17 | 0 | 0 | 0 | 15 (0) | la comprobación falló `publish-lag` | — |
 | [2026-11-29 14:05](checks/2026-11.md#es-boe-autonomico-20261129t140544z) | boe-autonomico | 17 | 0 | 0 | 0 | 15 (0) | la comprobación falló `publish-lag` | — |
 | [2026-11-29 12:46](checks/2026-11.md#es-boe-autonomico-20261129t124622z) | boe-autonomico | 17 | 0 | 0 | 0 | 15 (0) | la comprobación falló `publish-lag` | — |
