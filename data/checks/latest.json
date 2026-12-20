@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T15:18:42Z",
+ "generated": "2026-12-20T17:02:44Z",
  "latest": {
   "boe-autonomico|spain/basque-country/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {
     "awaiting_text": 0,
@@ -17,11 +17,11 @@
     "repo": 200,
     "source_in_scope": 214
    },
-   "check_id": "es-boe-autonomico-20261219T150542Z",
+   "check_id": "es-boe-autonomico-20261220T164944Z",
    "commits": null,
    "corpus": "spain/basque-country/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-19T15:07:21Z",
+   "finished": "2026-12-20T16:51:18Z",
    "flags": [
     {
      "detail": "1 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,7 +29,7 @@
     }
    ],
    "gap": 15,
-   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261219T150542Z); this repository's data run to 2026-10-30; 14 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 16:49 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261220T164944Z); this repository's data run to 2026-10-30; 14 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-19T06:15:27Z",
+   "snapshot": "2026-12-19T23:10:02Z",
    "source": "boe-autonomico",
-   "started": "2026-12-19T15:05:42Z",
+   "started": "2026-12-20T16:49:44Z",
    "unexplained": 0,
    "verify": null
   }
