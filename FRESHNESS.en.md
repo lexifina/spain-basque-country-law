@@ -8,8 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BOE consolidated legislation, autonomous communities (open data) · `spain/basque-country/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-23 13:50 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-29 06:11 UTC**.
 - Acts held here: 200; current at the source: 199; changed at the source since the version held here: 1; no longer at the source: 0.
+- Compared with the source in this read: 1 of the 200 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 15 (changed at the source since the version held here: 1, outside this repository's scope: 14); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
